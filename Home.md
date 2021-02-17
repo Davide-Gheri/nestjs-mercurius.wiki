@@ -12,7 +12,7 @@ npm i fastify mercurius @nestjs/platform-fastify
 ### Install nestjs-mercurius
 ```bash
 npm i nestjs-mercurius
-``
+```
 
 ### Install optional dependencies
 Use Altair as client GraphQL IDE
