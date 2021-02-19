@@ -58,7 +58,7 @@ export class ComplexityValidator implements ValidationRuleHost {
         simpleEstimator({ defaultComplexity: 1 }),
       ],
       onComplete(complexity) {
-        console.log('Test validator complexity:', complexity);
+        console.log('Query complexity:', complexity);
       },
     });
   }
