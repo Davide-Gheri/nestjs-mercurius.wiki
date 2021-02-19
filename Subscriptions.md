@@ -1,6 +1,7 @@
 Mercurius supports subscriptions out of the box
 
-The PubSub instance is exposed via the GraphQL Context, accessible with the `@nestjs/graphql` `@Context` decorator
+The PubSub instance is exposed via the GraphQL Context, accessible with the `@nestjs/graphql` `@Context` decorator.
+
 The signature of Mercurius `pubSub.subscribe()` is not compatible with the expected from `@nestjs/graphql` (it expect an AsyncIterator).
 `nestjs-mercurius` offers a `toAsyncIterator` function to handle this case.
 
