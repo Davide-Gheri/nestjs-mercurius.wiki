@@ -33,7 +33,7 @@ Using Validation rules like this is completely fine, but be aware that you canno
 To leverage the true power of NestJs framework, Validation rules can be defined as classes:
 
 ```typescript
-import { ValidationRule } from 'nestjs-mercurius';
+import { ValidationRule, ValidationRuleHost } from 'nestjs-mercurius';
 
 @ValidationRule()
 export class ComplexityValidator implements ValidationRuleHost {
