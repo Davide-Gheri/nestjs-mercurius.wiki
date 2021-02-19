@@ -5,7 +5,7 @@ The PubSub instance is exposed via the GraphQL Context, accessible with the `@ne
 The signature of Mercurius `pubSub.subscribe()` is not compatible with the expected from `@nestjs/graphql` (it expect an AsyncIterator).
 `nestjs-mercurius` offers a `toAsyncIterator` function to handle this case.
 
-```typscript
+```typescript
 import { PubSub } from 'mercurius';
 import { toAsyncIterator } from 'nestjs-mercurius';
 //...
