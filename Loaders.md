@@ -3,7 +3,7 @@ Mercurius offers a solution to the 1 + N query problem of GraphQL out of the box
 Loaders are defined like field resolvers that coalesces each of the request and combines them into a single, bulk query.
 
 ```typescript
-import { ResolveLoaderm LoaderQuery } from 'nestjs-mercurius'; 
+import { ResolveLoader, LoaderQuery } from 'nestjs-mercurius'; 
 
 @Resolver( => Cat)
 export class CatResolver {
