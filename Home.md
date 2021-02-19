@@ -23,3 +23,9 @@ Support GraphQL Uploads
 ```bash
 npm i mercurius-upload
 ```
+
+# Usage
+
+This module is an extension of the official `@nestjs/graphql` module, type definitions and resolvers works exactly in the same way (decorator has to be imported from `@nestjs/graphql`)
+This wiki will cover only the features that differentiates from the official Nestjs module
+
