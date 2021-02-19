@@ -1,4 +1,8 @@
-Mercurius supports GraphQL Federation out of the box
+Mercurius supports GraphQL Federation out of the box, but due to how this module interacts with Nestjs, a dependency of `@apollo/federation` is still needed
+
+```bash
+npm i @apollo/federation
+```
 
 To make a Nestjs application e federation Service, pass `federationMetadata: true` to MercuriusModuleOptions
 > Federation is tested only with code first approach
